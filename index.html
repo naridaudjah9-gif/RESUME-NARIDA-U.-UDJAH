@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narida U. Udjah | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #74b3de;
+            --text-dark: #2d3436;
+            --text-light: #636e72;
+            --bg-light: #f9f9f9;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            line-height: 1.6; 
+            margin: 0; 
+            color: var(--text-dark); 
+            background-color: var(--bg-light);
+        }
+
+        header { 
+            background: linear-gradient(135deg, var(--primary) 0%, #1a252f 100%);
+            color: white; 
+            padding: 4rem 2rem; 
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .profile {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid rgba(255,255,255,0.2);
+            object-fit: cover;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .profile:hover {
+            transform: scale(1.05);
+        }
+
+        header h1 { margin: 10px 0; font-size: 2.5rem; letter-spacing: -1px; }
+        header p { font-weight: 300; font-size: 1.1rem; opacity: 0.9; }
+
+        .container { max-width: 900px; margin: auto; padding: 40px 20px; }
+
+        .section { 
+            background: var(--white); 
+            padding: 30px; 
+            border-radius: 12px; 
+            margin-bottom: 30px; 
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 { 
+            font-size: 1.5rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            margin-top: 0;
+        }
+
+        h2::after {
+            content: "";
+            flex: 1;
+            height: 2px;
+            background: #eee;
+            margin-left: 15px;
+        }
+
+        .skills-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); 
+            gap: 15px; 
+            margin-top: 20px;
+        }
+
+        .skill-tag { 
+            background: var(--bg-light); 
+            padding: 12px; 
+            border-radius: 8px; 
+            text-align: center; 
+            font-weight: 600; 
+            color: var(--primary);
+            border: 1px solid #e0e0e0;
+            transition: all 0.3s ease;
+        }
+
+        .skill-tag:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-3px);
+            border-color: var(--accent);
+        }
+
+        .project-card {
+            border-left: 4px solid var(--accent);
+            padding-left: 20px;
+            background: #fcfcfc;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .contact-btn { 
+            display: inline-block; 
+            background: var(--accent); 
+            color: white; 
+            padding: 12px 30px; 
+            text-decoration: none; 
+            border-radius: 30px; 
+            font-weight: 600;
+            transition: background 0.3s ease;
+            box-shadow: 0 4px 10px rgba(122, 179, 216, 0.3);
+        }
+
+        .contact-btn:hover { 
+            background: #2980b9; 
+            transform: translateY(-1px);
+        }
+
+        footer { text-align: center; padding: 40px; color: var(--text-light); font-size: 0.9rem; }
+    </style>
+</head>
+
+<body> <header>
+        <img src="profile.jpg" alt="Narida U. Udjah" class="profile.jpg">
+        <h1>Narida U. Udjah</h1>
+        <p>IT Professional & Technical Facilitator</p>
+    </header>
+
+    <div class="container"> <section class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">Hardware Repair</div>
+                <div class="skill-tag">Networking</div>
+                <div class="skill-tag">HTML/CSS/JS</div>
+                <div class="skill-tag">MySQL</div>
+                <div class="skill-tag">Python/Java</div>
+                <div class="skill-tag">Troubleshooting</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Featured Project</h2>
+            <div class="project-card">
+                <h3>Online Syllabus Generator</h3>
+                <p>Developed a custom digital solution for <strong>PRMSU</strong> to streamline faculty workflows. This system replaced manual paperwork with a cloud-based management tool, significantly reducing administrative time.</p>
+            </div>
+        </section>
+
+        <section class="section" style="text-align: center;">
+            <h2>Let's Connect</h2>
+            <p>Interested in collaborating or hiring? Feel free to reach out!</p>
+            <p><strong>Email:</strong> naridaudjah9@gmail.com</p>
+            <a href="mailto:naridaudjah9@gmail.com" class="contact-btn">Send Message</a>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2024 Narida U. Udjah | Zamboanga City
+    </footer>
+
+    <script>
+        console.log("Portfolio Loaded Successfully");
+    </script>
+
+</body>
+</html>
